@@ -2,24 +2,24 @@
 #include <stdlib.h>
 
 int main() {
-    int n, i, *ptr, sum = 0;
+    int n, i, *p, sum = 0;
 
-    printf("Enter number of elements: ");
+    printf("Enter size of array: ");
     scanf("%d", &n);
 
-    ptr = (int *)malloc(n * sizeof(int));
-    if(ptr == NULL) {
-        printf("Memory not allocated");
+    p = (int *)malloc(n * sizeof(int));
+    if(p == NULL) {
+        printf("Memory allocation failed");
         return 0;
     }
 
-    printf("Enter elements: ");
+    printf("Enter %d elements: ", n);
     for(i = 0; i < n; i++) {
-        scanf("%d", ptr + i);
-        sum = sum + *(ptr + i);
+        scanf("%d", &p[i]);
+        sum = sum + p[i];
     }
 
-    printf("Sum = %d", sum);
-    free(ptr);
+    printf("Sum of array elements = %d", sum);
+    free(p);
     return 0;
 }
