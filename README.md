@@ -1,7 +1,8 @@
 # Lab-Experiments
 Adabala Venkata Sai Vismitha 
 CSE-A
-PPS COURSE ACTIVITY 1
+PPS COURSE ACTIVITY 1(WEEK 1 TO WEEK 5)
+PPS COURSE ACTIVITY 2(WEEK 6 TO WEEK 15)
 Register Number: 26BV1A05003
 
 
